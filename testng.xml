@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="rika-stockbit Test Suite" verbose="2">
+
+    <test name="API Tests — JSONPlaceholder">
+        <classes>
+            <class name="id.rika.stockbit.runners.ApiTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="Web Tests — Bibit Explore">
+        <classes>
+            <class name="id.rika.stockbit.runners.BrowserTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="Mobile Tests — SauceDemo Android">
+        <classes>
+            <class name="id.rika.stockbit.runners.MobileTestRunner"/>
+        </classes>
+    </test>
+
+</suite>
